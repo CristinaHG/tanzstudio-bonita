@@ -9,7 +9,7 @@
     <p class="hero-lead">
       Dein Ort zum Tanzen, Lachen und Wohlfühlen.
     </p>
-    <p class="hero-text">Ein Ort, an dem Freude an Musik wichtiger ist als perfekte Tanzschritte. Komm so, wie du bist – und beweg dich mit uns.</p>
+    <p class="hero-text">Hier zählt nicht der perfekte Tanzschritt, sondern die Freude daran. Komm, wie du bist.</p>
     <a class="button" href="#interesse">Ich will mittanzen <span aria-hidden="true">↗</span></a>
     <p class="hero-note">Für Kinder, Jugendliche und Erwachsene · Wietzendorf</p>
   </div>
@@ -18,7 +18,7 @@
     <div class="art-orbit orbit-two"></div>
     <div class="art-sun">
       <img
-        src={`${import.meta.env.BASE_URL}/images/dancing-in-studio.png`}
+        src={`${import.meta.env.BASE_URL}/images/JoyfulDanceatTanzstudioBonita.png`}
         alt="Cristina dancing"
       />
     </div>
@@ -86,10 +86,10 @@
 .art-sun {
   overflow: hidden;
   position: absolute;
-  width: 235px;
-  height: 235px;
+  width: 255px;
+  height: 255px;
   border-radius: 50%;
-  top: 55px;
+  top: 45px;
   left: 50%;
   transform: translateX(-50%);
 }
@@ -99,9 +99,9 @@
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: right 30%;
-  transform: scale(1.6);
-  transform-origin: center 5%;
+  object-position: center top;
+  transform: scale(1.04) translateX(-3%);
+  transform-origin: center top;
 }
 
 .art-orbit {
@@ -201,5 +201,10 @@
     width: 100%;
     margin: auto;
   }
+  .art-sun {
+      width: 235px;
+      height: 235px;
+      top: 35px;
+    }
 }
 </style>
