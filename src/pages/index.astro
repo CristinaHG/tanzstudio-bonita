@@ -71,8 +71,6 @@ import CourseCard from "../components/CourseCard.astro";
 
 </section>
 
-
-
 <section class="section-wrap prices" id="preise">
   <div class="section-heading">
     <div>
@@ -85,47 +83,38 @@ import CourseCard from "../components/CourseCard.astro";
     <article class="price-card">
       <p class="eyebrow">FÜR KINDER</p>
       <h3>Zumba Kids Jr. & Kids</h3>
+
       <div class="price-amount">
         <span class="amount">XX €</span>
         <span class="period">/ Monat</span>
       </div>
-      <p>Dein fester Platz in einer wöchentlichen Tanzstunde.</p>
-      <ul>
-        <li>Eine feste Tanzstunde pro Woche</li>
-        <li>Monatlicher Mitgliedsbeitrag</li>
-        <li>Gemeinsam tanzen und Spaß haben</li>
-      </ul>
+
+      <p>Musik, Bewegung und jede Menge Tanzspaß für kleine Wirbelwinde.</p>
+
+      <div class="sibling-note">
+        <h4>Geschwisterrabatt</h4>
+        <p>Wenn Geschwister gemeinsam bei Bonita tanzen, gibt es einen Rabatt auf den Mitgliedsbeitrag.</p>
+      </div>
     </article>
 
     <article class="price-card">
       <p class="eyebrow">FÜR TEENS & ERWACHSENE</p>
       <h3>Zumba Teens & Adults</h3>
+
       <div class="price-amount">
         <span class="amount">XX €</span>
         <span class="period">/ Monat</span>
       </div>
-      <p>Musik an, Alltag aus – deine wöchentliche Auszeit.</p>
-      <ul>
-        <li>Eine feste Tanzstunde pro Woche</li>
-        <li>Monatlicher Mitgliedsbeitrag</li>
-        <li>Bewegung, Musik und Gemeinschaft</li>
-      </ul>
-    </article>
-  </div>
 
-  <div class="sibling-note">
-    <h3>Gemeinsam macht Tanzen noch mehr Spaß!</h3>
-    <p>
-      Für Geschwister, die gemeinsam bei Bonita tanzen,
-      bieten wir einen Geschwisterrabatt an.
-    </p>
+      <p>Musik an, Alltag aus – deine wöchentliche (Spaß) Auszeit.</p>
+    </article>
   </div>
 
   <p class="price-note">
     Preise und weitere Mitgliedschaftsbedingungen werden vor Kursstart bekannt gegeben.
   </p>
-</section>
 
+</section>
 
 
 <section class="about" id="ueber-mich">
@@ -403,24 +392,43 @@ h2{font-size:clamp(38px,5vw,58px);line-height:1.08;margin-bottom:0}
 .footer-links{display:flex;justify-content:center;gap:22px;font-size:10px;margin-bottom:22px}
 .footer small{font-size:9px;color:#9b8c82}
 
-.sibling-note {
-  margin-top: 32px;
-  padding: 24px;
-  background: var(--cream);
-  text-align: center;
+.price-amount {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 16px 0;
 }
 
-.sibling-note h3 {
-  margin: 0 0 8px;
-  font-size: 17px;
+.price-amount .amount {
+  font-size: 32px;
+  font-weight: 700;
   color: var(--terracotta);
+}
+
+.price-amount .period {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.sibling-note {
+  margin-top: 24px;
+  padding: 14px 16px;
+  background: #f3e9e2;
+  border-radius: 6px;
+}
+
+.sibling-note h4 {
+  margin: 0 0 6px;
+  color: var(--terracotta);
+  font-size: 14px;
 }
 
 .sibling-note p {
   margin: 0;
   font-size: 13px;
-  line-height: 1.7;
+  line-height: 1.5;
 }
+
 .price-amount {
   display: flex;
   align-items: baseline;
